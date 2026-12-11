@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews | StayEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">StayEase.</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="why.html">Why Choose Us</a>
+        <a href="offers.html">Offers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-buttons">
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<section class="page-title">
+    <h1>Guest Reviews</h1>
+    <p>See what our sample guests say about StayEase.</p>
+</section>
+
+<section class="section">
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <h3>Rahul Sharma</h3>
+            <p>The website is simple to use and finding hotels by city is easy.</p>
+            <p class="note">Sample Review</p>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <h3>Priya Verma</h3>
+            <p>I liked the clean layout and the hotel details are easy to understand.</p>
+            <p class="note">Sample Review</p>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <h3>Aman Gupta</h3>
+            <p>A helpful demo platform for exploring stays in different cities.</p>
+            <p class="note">Sample Review</p>
+        </div>
+
+    </div>
+
+    <div class="form-box">
+
+        <h2 style="text-align:center;color:#102a43">Write a Review</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your sample review has been submitted.'); this.reset();">
+
+            <label>Your Name</label>
+            <input type="text" required placeholder="Enter your name">
+
+            <label>Rating</label>
+            <select required>
+                <option value="">Choose Rating</option>
+                <option>5 - Excellent</option>
+                <option>4 - Very Good</option>
+                <option>3 - Good</option>
+                <option>2 - Fair</option>
+                <option>1 - Poor</option>
+            </select>
+
+            <label>Your Review</label>
+            <textarea required placeholder="Write your experience..."></textarea>
+
+            <button type="submit">Submit Review</button>
+
+        </form>
+
+        <p class="note">Reviews submitted in this demo are not saved.</p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 StayEase. All Rights Reserved.</p>
+    <p>Your Comfort, Our Priority.</p>
+    <p>
+        <a href="reviews.html">Reviews</a> |
+        <a href="suggestions.html">Suggestions</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
