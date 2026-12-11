@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | StayEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">StayEase.</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="why.html">Why Choose Us</a>
+        <a href="offers.html">Offers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-buttons">
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<section class="page-title">
+    <h1>Welcome Back</h1>
+    <p>Login to your StayEase demo account.</p>
+</section>
+
+<div class="form-box">
+
+    <form onsubmit="event.preventDefault(); alert('Login demo submitted!'); this.reset();">
+
+        <label>Email Address</label>
+        <input type="email" required placeholder="Enter your email">
+
+        <label>Password</label>
+        <input type="password" required placeholder="Enter your password">
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p class="note">
+        New here?
+        <a href="register.html">Register</a>
+    </p>
+
+    <p class="note">
+        Demo only: real account authentication is not connected.
+    </p>
+
+</div>
+
+<footer>
+    <p>© 2026 StayEase. All Rights Reserved.</p>
+    <p>Your Comfort, Our Priority.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
