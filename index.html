@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | StayEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">StayEase.</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="why.html">Why Choose Us</a>
+        <a href="offers.html">Offers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-buttons">
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<main class="new-hero">
+
+    <div class="hero-content">
+        <span class="hero-tag">YOUR JOURNEY, OUR COMMITMENT</span>
+
+        <h1>STAY HAPPY AND<br> <span>EASE</span></h1>
+
+        <p>
+            Discover beautiful destinations, exceptional stays
+            and unforgettable experiences with StayEase.
+        </p>
+    </div>
+
+    <form class="new-search-box"
+          action="hotels.html" method="get">
+
+        <div class="search-heading">
+            <h2>Find Your Perfect Stay</h2>
+            <p>Where would you like to go?</p>
+        </div>
+
+        <div class="search-fields">
+
+            <div class="search-field">
+                <label for="city">DESTINATION</label>
+                <select id="city" name="city" required>
+                    <option value="">Select a city</option>
+                    <option value="Indore">Indore</option>
+                    <option value="Bhopal">Bhopal</option>
+                    <option value="Ujjain">Ujjain</option>
+                    <option value="Dewas">Dewas</option>
+                    <option value="Jabalpur">Jabalpur</option>
+                </select>
+            </div>
+
+            <div class="search-field">
+                <label for="from">CHECK IN</label>
+                <input type="date" id="from" name="from" required>
+            </div>
+
+            <div class="search-field">
+                <label for="to">CHECK OUT</label>
+                <input type="date" id="to" name="to" required>
+            </div>
+
+            <button type="submit" class="new-search-btn">
+                Search Hotels →
+            </button>
+
+        </div>
+    </form>
+
+</main>
+
+<section class="section">
+
+    <div class="page-title">
+        <h1>Popular Hotels</h1>
+        <p>Explore some of our sample stays.</p>
+    </div>
+
+    <div class="hotel-container">
+
+        <div class="hotel-card">
+            <img src="https://images.pexels.com/photos/8082564/pexels-photo-8082564.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="Grand Palace Hotel">
+            <div class="hotel-info">
+                <h3>Grand Palace Hotel</h3>
+                <p>Indore, Madhya Pradesh</p>
+                <div class="price">₹2,499 / Night</div>
+                <a class="btn" href="hotels.html">View Hotels</a>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img src="https://images.pexels.com/photos/14917460/pexels-photo-14917460.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="Royal Comfort">
+            <div class="hotel-info">
+                <h3>Royal Comfort</h3>
+                <p>Bhopal, Madhya Pradesh</p>
+                <div class="price">₹3,199 / Night</div>
+                <a class="btn" href="hotels.html">View Hotels</a>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="Marble Rocks Resort">
+            <div class="hotel-info">
+                <h3>Marble Rocks Resort</h3>
+                <p>Jabalpur, Madhya Pradesh</p>
+                <div class="price">₹3,499 / Night</div>
+                <a class="btn" href="hotels.html">View Hotels</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 StayEase. All Rights Reserved.</p>
+    <p>Your Comfort, Our Priority.</p>
+    <p>
+        <a href="reviews.html">Reviews</a> |
+        <a href="suggestions.html">Suggestions</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels | StayEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">StayEase.</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="why.html">Why Choose Us</a>
+        <a href="offers.html">Offers</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-buttons">
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<section class="page-title">
+    <h1>Find Your Stay</h1>
+    <p>Choose a city to explore sample hotels.</p>
+</section>
+
+<section class="section">
+
+    <form class="search-box" id="hotelSearch">
+
+        <div>
+            <label>Destination</label>
+            <select id="cityFilter">
+                <option value="all">Select city</option>
+                <option value="indore">Indore</option>
+                <option value="bhopal">Bhopal</option>
+                <option value="ujjain">Ujjain</option>
+                <option value="dewas">Dewas</option>
+                <option value="jabalpur">Jabalpur</option>
+            </select>
+        </div>
+
+        <div>
+            <label>From</label>
+            <input type="date" id="fromDate">
+        </div>
+
+        <div>
+            <label>To</label>
+            <input type="date" id="toDate">
+        </div>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+    <div class="hotel-container">
+
+        <!-- INDORE HOTELS -->
+
+        <div class="hotel-card" data-city="indore">
+            <img src="https://images.pexels.com/photos/8082564/pexels-photo-8082564.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Grand Palace Hotel</h3>
+                <p>Indore, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,499 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="indore">
+            <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>The Fern Residency</h3>
+                <p>Indore, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,899 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="indore">
+            <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Hotel Skyline</h3>
+                <p>Indore, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹1,999 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <!-- BHOPAL HOTELS -->
+
+        <div class="hotel-card" data-city="bhopal">
+            <img src="https://images.pexels.com/photos/14917460/pexels-photo-14917460.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Royal Comfort</h3>
+                <p>Bhopal, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹3,199 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="bhopal">
+            <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Lake View Inn</h3>
+                <p>Bhopal, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,599 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="bhopal">
+            <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Capital Suites</h3>
+                <p>Bhopal, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,199 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <!-- UJJAIN HOTELS -->
+
+        <div class="hotel-card" data-city="ujjain">
+            <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Mahakal Residency</h3>
+                <p>Ujjain, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,299 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="ujjain">
+            <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Shipra Palace</h3>
+                <p>Ujjain, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹1,899 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="ujjain">
+            <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Divine Stay</h3>
+                <p>Ujjain, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,699 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <!-- DEWAS HOTELS -->
+
+        <div class="hotel-card" data-city="dewas">
+            <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Silver Leaf Hotel</h3>
+                <p>Dewas, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹1,799 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="dewas">
+            <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>City Crown Inn</h3>
+                <p>Dewas, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,099 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="dewas">
+            <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Green Valley Stay</h3>
+                <p>Dewas, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹1,599 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <!-- JABALPUR HOTELS -->
+
+        <div class="hotel-card" data-city="jabalpur">
+            <img src="https://images.pexels.com/photos/189296/pexels-photo-189296.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Marble Rocks Resort</h3>
+                <p>Jabalpur, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹3,499 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="jabalpur">
+            <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Narmada Grand</h3>
+                <p>Jabalpur, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,799 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="hotel-card" data-city="jabalpur">
+            <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800">
+            <div class="hotel-info">
+                <h3>Central Park Hotel</h3>
+                <p>Jabalpur, Madhya Pradesh</p>
+                <div class="stars">★★★★☆</div>
+                <div class="price">₹2,199 / Night</div>
+                <button onclick="alert('This is a sample booking website.')">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noResults" class="note hidden">
+        No sample hotels found for this city.
+    </p>
+
+    <p class="note">
+        All hotel names and prices are sample/demo data.
+    </p>
+
+</section>
+
+<footer>
+    <p>Your Comfort, Our Priority.</p>
+    <p>
+        <a href="reviews.html">Reviews</a> |
+        <a href="suggestions.html">Suggestions</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
